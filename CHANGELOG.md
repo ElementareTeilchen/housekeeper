@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Drop support for TYPO3 12. The last version supporting TYPO3 12 is 1.3.2.
+
 ## 1.2.2
 
 - Fix `move` command failing in TYPO3 12 if source and target directory are the same

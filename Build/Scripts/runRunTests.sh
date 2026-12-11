@@ -14,8 +14,8 @@ PHP_VERSIONS=(
 )
 
 TYPO3_VERSIONS=(
-    'typo3/cms-core:^12.4'
     'typo3/cms-core:^13.4'
+    'typo3/cms-core:^14.0'
 )
 
 DBMS_VARIANTS=(
