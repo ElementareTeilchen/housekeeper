@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2.0.0
 
 - Drop support for TYPO3 12. The last version supporting TYPO3 12 is 1.3.2.
 
